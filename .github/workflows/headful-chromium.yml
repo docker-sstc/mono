@@ -1,6 +1,6 @@
 env:
   PACKAGE_ID: headful-chromium
-  PLAYWRIGHT_VERSION: 1.65.0
+  PLAYWRIGHT_VERSION: 1.65.1
 on:
   push:
     branches:
